@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seatwork 2 Third Quarter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .radio-group {
+      margin-top: 5px;
+    }
+
+    select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      color: white;
+      cursor: pointer;
+      background: linear-gradient(to right, red, orange, yellow, green, cyan);
+    }
+
+    .result {
+      text-align: center;
+      margin-top: 20px;
+      display: none;
+    }
+
+    .result img {
+      width: 200px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Seatwork 2 Third Quarter</h2>
+
+    <label>Are you done with the online registration?</label>
+    <div class="radio-group">
+      <input type="radio" name="registration" checked> Yes
+      <input type="radio" name="registration"> No
+    </div>
+
+    <label>Do you have the medical clearance from the clinic?</label>
+    <div class="radio-group">
+      <input type="radio" name="medical" checked> Yes
+      <input type="radio" name="medical"> No
+    </div>
+
+    <label>What's your Grade & Section?</label>
+    <select>
+      <option>7</option>
+      <option>8</option>
+      <option>9</option>
+      <option>10</option>
+    </select>
+
+    <select>
+      <option>Ruby</option>
+      <option>Emerald</option>
+      <option>Sapphire</option>
+    </select>
+
+    <button onclick="showResult()">Sign up</button>
+
+    <div class="result" id="result">
+      <p><strong>Congratulations!</strong> You are part of the Yellow Tigers 🐯</p>
+      <img src="https://i.imgur.com/9XnqZ0A.png" alt="Yellow Tigers">
+    </div>
+  </div>
+
+  <script>
+    function showResult() {
+      document.getElementById("result").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
